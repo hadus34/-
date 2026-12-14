@@ -12,7 +12,6 @@
 - run_crc_analysis.py: FASTA 시료를 일괄 분석해 crc_results.csv로 저장
 - plot_crc_results.py: 분석 결과를 crc_summary_chart.png 막대그래프로 시각화
 - test_crc.py: assert 기반 단위 테스트 및 CSV 통합 테스트
-- crc_ncbi_test/check_ncbi.py: NCBI 실제 공개 유전자 서열(DQ012971.1, J01859.1, NM_004985.5, NM_004333.6, NM_000038.6) 검증
 
 ## 3. 실행 방법
 ```bash
