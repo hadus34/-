@@ -1,0 +1,11 @@
+sample_id,status,length,gc_percent,protein,risk_level,marker_found
+microbe_1_fada_fwd,ok,30,30.0,-,risk,fadA_forward
+microbe_2_fada_rev,ok,30,70.0,-,risk,fadA_reverse_complement
+microbe_3_nusg_fwd,ok,30,26.7,-,risk,nusG_detected
+microbe_4_normal,ok,30,46.7,-,normal,no_marker
+human_kras_wt,ok,24,50.0,MGGVGKS,normal,kras_wt
+human_kras_mut,ok,24,45.8,MDGVGKS,risk,kras_G12D
+human_braf_mut,ok,24,41.7,MEKSRWS,risk,braf_V600E
+human_apc_trunc,ok,24,37.5,MQFPA,risk,apc_truncated
+error_invalid,invalid_character,,,,,
+error_empty,empty_sequence,,,,,
